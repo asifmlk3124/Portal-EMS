@@ -1,0 +1,38 @@
+﻿Employee Management System — Reports & Analytics
+Report: ALL  |  Department: All  |  Employee: All  |  Range: All Time
+
+Employee Summary Metrics
+Metric,Value
+Total Employees,0
+Active Employees,0
+Inactive Employees,0
+Active Rate (%),0%
+New Joiners in Period,0
+
+Department-wise Employee Distribution
+Department,Total,Active,Inactive
+No records in selected scope
+
+Department-wise Attendance Comparison
+Department,Records,Present,Late,Half Day,Absent,On Leave,Attendance Rate
+No records in selected scope
+
+Monthly Attendance Trends
+Month,Total,Present,Absent,Late
+No records in selected scope
+
+Leave Type Distribution
+Leave Type,Requests,Total Days
+No records in selected scope
+
+Monthly Leave Trends
+Month,Total,Approved,Pending,Rejected,Leave Days
+No records in selected scope
+
+Department-wise Payroll Summary
+Department,Runs,Net Expenditure,Paid Amount,Pending Amount
+No records in selected scope
+
+Monthly Salary Expenditure
+Month,Runs,Net Salary,Paid,Pending
+No records in selected scope
